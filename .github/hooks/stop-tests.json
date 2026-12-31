@@ -1,0 +1,10 @@
+{
+  "hooks": {
+    "agentStop": [
+      {
+        "type": "command",
+        "command": "python scripts/stop_tests.py"
+      }
+    ]
+  }
+}
